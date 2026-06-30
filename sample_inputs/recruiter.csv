@@ -1,0 +1,6 @@
+name,email,phone,current_company,title,location,skills
+Alice Johnson,alice.j@gmail.com,+1-415-555-0192,Stripe,Senior Software Engineer,"San Francisco, CA",Python;Go;Kubernetes;PostgreSQL
+Bob Smith,bob.smith@outlook.com,(650) 555 7834,Google,Staff Engineer,"Mountain View, CA",Java;Distributed Systems;Spanner;C++
+Carol White,carol@yahoo.com,415.555.0011,OpenAI,ML Engineer,"New York, NY",Python;PyTorch;CUDA;Transformers
+Dan  Brown,,+44 20 7946 0958,DeepMind,Research Scientist,"London, UK",Python;JAX;Reinforcement Learning
+Eve Davis,eve.davis@company.io,+1(800)5550199,Startup Inc,Full Stack Dev,"Austin, TX",JavaScript;React;Node.js;MongoDB

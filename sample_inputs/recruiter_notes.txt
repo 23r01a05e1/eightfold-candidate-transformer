@@ -1,0 +1,29 @@
+RECRUITER NOTES - Batch 7
+========================
+
+Candidate: Alice Johnson
+Spoke with Alice on June 20th. She's currently at Stripe, 7 years exp. Really strong background
+in distributed systems and Python. Mentioned interest in ML infra roles. Available from Aug 2026.
+Reach at alice.j@gmail.com or her work email alice.johnson@stripe.com. Skills: Python, Go, gRPC, K8s.
+Overall rating: Strong Yes.
+
+---
+
+Candidate: Dan Brown
+Dan is a Research Scientist at DeepMind in London. PhD from Cambridge (2019, Machine Learning).
+Phone: +44 20 7946 0958. Email: dan.brown@deepmind.com. About 5 years of post-PhD experience.
+Expertise: Reinforcement Learning, JAX, Python, multi-agent systems. Published 3 NeurIPS papers.
+He's open to remote roles. Rating: Yes.
+
+---
+
+Candidate: UNKNOWN / Spam entry
+lorem ipsum not a real candidate xyz123@@##
+no valid info here
+
+---
+
+Candidate: Eve Davis
+Referred by Bob (internal). Eve is full stack, Austin TX. About 4 years exp.
+Great at React, Node, MongoDB. GitHub: github.com/eve-codes. Email: eve.davis@company.io
+Rating: Maybe - needs system design round.

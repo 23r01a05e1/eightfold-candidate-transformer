@@ -1,0 +1,45 @@
+[
+  {
+    "login": "alicejohnson",
+    "name": "Alice Johnson",
+    "email": "alice.j@gmail.com",
+    "bio": "Building payments infra @stripe. Open source contributor.",
+    "location": "San Francisco, CA",
+    "blog": "https://alicejohnson.dev",
+    "html_url": "https://github.com/alicejohnson",
+    "public_repos": 42,
+    "languages": ["Python", "Go", "Shell"],
+    "repos": [
+      {"name": "k8s-operator", "description": "Kubernetes operator for stateful apps", "stars": 312, "language": "Go"},
+      {"name": "pg-utils", "description": "PostgreSQL utility scripts", "stars": 87, "language": "Python"}
+    ]
+  },
+  {
+    "login": "eve-codes",
+    "name": "Eve Davis",
+    "email": "eve.davis@company.io",
+    "bio": "Full stack developer. Love React and building fast UIs.",
+    "location": "Austin, TX, USA",
+    "blog": null,
+    "html_url": "https://github.com/eve-codes",
+    "public_repos": 18,
+    "languages": ["JavaScript", "TypeScript", "Python"],
+    "repos": [
+      {"name": "react-dashboard", "description": "Analytics dashboard in React", "stars": 55, "language": "JavaScript"}
+    ]
+  },
+  {
+    "login": "carol-ml",
+    "name": "Carol White",
+    "email": "carol@yahoo.com",
+    "bio": null,
+    "location": "New York, NY",
+    "blog": "https://carolwhite.ai",
+    "html_url": "https://github.com/carol-ml",
+    "public_repos": 9,
+    "languages": ["Python", "Jupyter Notebook"],
+    "repos": [
+      {"name": "transformer-experiments", "description": "Fine-tuning experiments", "stars": 201, "language": "Python"}
+    ]
+  }
+]

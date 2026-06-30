@@ -1,0 +1,51 @@
+[
+  {
+    "applicant_name": "Alice Johnson",
+    "contact_email": "alice.johnson@stripe.com",
+    "mobile": "4155550192",
+    "employer": "Stripe",
+    "job_title": "Senior Software Engineer",
+    "geo": "San Francisco, California, United States",
+    "years_exp": 7,
+    "bio": "Passionate engineer focused on payments infrastructure and reliability.",
+    "education_records": [
+      {"school": "MIT", "degree": "B.S.", "field": "Computer Science", "grad_year": 2017}
+    ],
+    "work_history": [
+      {"company": "Stripe", "role": "Senior Software Engineer", "from": "2021-03", "to": null, "desc": "Led migration of payments core to microservices."},
+      {"company": "Twilio", "role": "Software Engineer", "from": "2018-06", "to": "2021-02", "desc": "Built SMS delivery pipeline."}
+    ],
+    "tags": ["Python", "go", "kubernetes", "postgresql", "grpc"]
+  },
+  {
+    "applicant_name": "Bob Smith",
+    "contact_email": "bsmith@google.com",
+    "mobile": null,
+    "employer": "Google",
+    "job_title": "Staff Engineer",
+    "geo": "Mountain View, CA, USA",
+    "years_exp": 12,
+    "bio": "Distributed systems expert with deep experience in large-scale storage.",
+    "education_records": [
+      {"school": "Stanford University", "degree": "M.S.", "field": "Computer Science", "grad_year": 2012}
+    ],
+    "work_history": [
+      {"company": "Google", "role": "Staff Engineer", "from": "2016-01", "to": null, "desc": "Tech lead for Spanner."},
+      {"company": "Amazon", "role": "SDE II", "from": "2012-07", "to": "2015-12", "desc": "DynamoDB team."}
+    ],
+    "tags": ["Java", "distributed systems", "spanner", "c++", "bigtable"]
+  },
+  {
+    "applicant_name": "Frank Garcia",
+    "contact_email": "frank@example.com",
+    "mobile": "INVALID_PHONE",
+    "employer": "",
+    "job_title": null,
+    "geo": null,
+    "years_exp": null,
+    "bio": null,
+    "education_records": [],
+    "work_history": [],
+    "tags": []
+  }
+]

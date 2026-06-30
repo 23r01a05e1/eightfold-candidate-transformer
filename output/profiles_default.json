@@ -1,0 +1,768 @@
+[
+  {
+    "candidate_id": "cand_9388c67146ea",
+    "full_name": "Alice Johnson",
+    "emails": [
+      "alice.johnson@stripe.com",
+      "alice.j@gmail.com"
+    ],
+    "phones": [
+      "+14155550192"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "github": "https://github.com/alicejohnson",
+      "linkedin": null,
+      "other": [
+        "https://alicejohnson.dev"
+      ]
+    },
+    "headline": "Passionate engineer focused on payments infrastructure and reliability.",
+    "years_experience": 7.0,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "ats_json",
+          "github",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Go",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "ats_json",
+          "github",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 1.0,
+        "sources": [
+          "recruiter_csv",
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "PostgreSQL",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv",
+          "ats_json"
+        ]
+      },
+      {
+        "name": "gRPC",
+        "confidence": 0.8,
+        "sources": [
+          "ats_json",
+          "recruiter_notes"
+        ]
+      },
+      {
+        "name": "Shell/Bash",
+        "confidence": 0.4,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Stripe",
+        "title": "Senior Software Engineer",
+        "start": "2021-03",
+        "end": null,
+        "summary": "Led migration of payments core to microservices."
+      },
+      {
+        "company": "Twilio",
+        "title": "Software Engineer",
+        "start": "2018-06",
+        "end": "2021-02",
+        "summary": "Built SMS delivery pipeline."
+      }
+    ],
+    "education": [
+      {
+        "institution": "MIT",
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "end_year": "2017"
+      }
+    ],
+    "provenance": {
+      "full_name": {
+        "source": "ats_json",
+        "method": "conflict_resolved"
+      },
+      "emails": {
+        "source": [
+          "recruiter_csv",
+          "ats_json"
+        ],
+        "method": "union"
+      },
+      "phones": {
+        "source": [
+          "ats_json"
+        ],
+        "method": "union"
+      },
+      "location": {
+        "source": "ats_json",
+        "method": "conflict_resolved"
+      },
+      "headline": {
+        "source": "ats_json",
+        "method": "conflict_resolved"
+      },
+      "years_experience": {
+        "source": "ats_json",
+        "method": "conflict_resolved"
+      },
+      "skills": {
+        "source": "union",
+        "method": "corroboration_boosted"
+      },
+      "experience": {
+        "source": "merged",
+        "method": "deduped_by_company_title"
+      },
+      "education": {
+        "source": "merged",
+        "method": "deduped_by_institution"
+      }
+    },
+    "overall_confidence": 1.0
+  },
+  {
+    "candidate_id": "cand_02cdc47895f9",
+    "full_name": "Bob Smith",
+    "emails": [
+      "bob.smith@outlook.com"
+    ],
+    "phones": [
+      "+16505557834"
+    ],
+    "location": {
+      "city": "Mountain View",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "github": null,
+      "linkedin": null,
+      "other": []
+    },
+    "headline": "Staff Engineer at Google",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Java",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Distributed Systems",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Google Spanner",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Google",
+        "title": "Staff Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "provenance": {
+      "full_name": {
+        "source": "recruiter_csv",
+        "method": "best_source"
+      },
+      "emails": {
+        "source": [
+          "recruiter_csv"
+        ],
+        "method": "union"
+      },
+      "phones": {
+        "source": [
+          "recruiter_csv"
+        ],
+        "method": "union"
+      },
+      "location": {
+        "source": "recruiter_csv",
+        "method": "best_source"
+      },
+      "headline": {
+        "source": "recruiter_csv",
+        "method": "best_source"
+      },
+      "years_experience": {
+        "source": null,
+        "method": "missing"
+      },
+      "skills": {
+        "source": "union",
+        "method": "corroboration_boosted"
+      },
+      "experience": {
+        "source": "merged",
+        "method": "deduped_by_company_title"
+      },
+      "education": {
+        "source": "merged",
+        "method": "deduped_by_institution"
+      }
+    },
+    "overall_confidence": 0.594
+  },
+  {
+    "candidate_id": "cand_4bf303b5be6c",
+    "full_name": "Carol White",
+    "emails": [
+      "carol@yahoo.com"
+    ],
+    "phones": [
+      "+14155550011"
+    ],
+    "location": {
+      "city": "New York",
+      "region": "NY",
+      "country": "US"
+    },
+    "links": {
+      "github": "https://github.com/carol-ml",
+      "linkedin": null,
+      "other": [
+        "https://carolwhite.ai"
+      ]
+    },
+    "headline": "ML Engineer at OpenAI",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv",
+          "github"
+        ]
+      },
+      {
+        "name": "PyTorch",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "CUDA",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Transformers (HuggingFace)",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Jupyter Notebook",
+        "confidence": 0.4,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "OpenAI",
+        "title": "ML Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "provenance": {
+      "full_name": {
+        "source": "recruiter_csv",
+        "method": "conflict_resolved"
+      },
+      "emails": {
+        "source": [
+          "recruiter_csv"
+        ],
+        "method": "union"
+      },
+      "phones": {
+        "source": [
+          "recruiter_csv"
+        ],
+        "method": "union"
+      },
+      "location": {
+        "source": "recruiter_csv",
+        "method": "conflict_resolved"
+      },
+      "headline": {
+        "source": "recruiter_csv",
+        "method": "best_source"
+      },
+      "years_experience": {
+        "source": null,
+        "method": "missing"
+      },
+      "skills": {
+        "source": "union",
+        "method": "corroboration_boosted"
+      },
+      "experience": {
+        "source": "merged",
+        "method": "deduped_by_company_title"
+      },
+      "education": {
+        "source": "merged",
+        "method": "deduped_by_institution"
+      }
+    },
+    "overall_confidence": 0.728
+  },
+  {
+    "candidate_id": "cand_255df7359d9a",
+    "full_name": "Dan Brown",
+    "emails": [
+      "dan.brown@deepmind.com"
+    ],
+    "phones": [
+      "+442079460958"
+    ],
+    "location": {
+      "city": "London",
+      "country": "GB"
+    },
+    "links": {
+      "github": null,
+      "linkedin": null,
+      "other": []
+    },
+    "headline": "Research Scientist at DeepMind",
+    "years_experience": 5.0,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "JAX",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Reinforcement Learning",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "DeepMind",
+        "title": "Research Scientist",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "provenance": {
+      "full_name": {
+        "source": "recruiter_csv",
+        "method": "conflict_resolved"
+      },
+      "emails": {
+        "source": [
+          "recruiter_notes"
+        ],
+        "method": "union"
+      },
+      "phones": {
+        "source": [
+          "recruiter_csv"
+        ],
+        "method": "union"
+      },
+      "location": {
+        "source": "recruiter_csv",
+        "method": "best_source"
+      },
+      "headline": {
+        "source": "recruiter_csv",
+        "method": "conflict_resolved"
+      },
+      "years_experience": {
+        "source": "recruiter_notes",
+        "method": "best_source"
+      },
+      "skills": {
+        "source": "union",
+        "method": "corroboration_boosted"
+      },
+      "experience": {
+        "source": "merged",
+        "method": "deduped_by_company_title"
+      },
+      "education": {
+        "source": "merged",
+        "method": "deduped_by_institution"
+      }
+    },
+    "overall_confidence": 0.772
+  },
+  {
+    "candidate_id": "cand_53a4b9fedee1",
+    "full_name": "Eve Davis",
+    "emails": [
+      "eve.davis@company.io"
+    ],
+    "phones": [
+      "+18005550199"
+    ],
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    },
+    "links": {
+      "github": "https://github.com/eve-codes",
+      "linkedin": null,
+      "other": []
+    },
+    "headline": "Full Stack Dev at Startup Inc",
+    "years_experience": 4.0,
+    "skills": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.8,
+        "sources": [
+          "recruiter_csv",
+          "github"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "MongoDB",
+        "confidence": 0.6,
+        "sources": [
+          "recruiter_csv"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.4,
+        "sources": [
+          "github"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.4,
+        "sources": [
+          "github"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Startup Inc",
+        "title": "Full Stack Dev",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "provenance": {
+      "full_name": {
+        "source": "recruiter_csv",
+        "method": "conflict_resolved"
+      },
+      "emails": {
+        "source": [
+          "recruiter_csv"
+        ],
+        "method": "union"
+      },
+      "phones": {
+        "source": [
+          "recruiter_csv"
+        ],
+        "method": "union"
+      },
+      "location": {
+        "source": "recruiter_csv",
+        "method": "conflict_resolved"
+      },
+      "headline": {
+        "source": "recruiter_csv",
+        "method": "conflict_resolved"
+      },
+      "years_experience": {
+        "source": "recruiter_notes",
+        "method": "best_source"
+      },
+      "skills": {
+        "source": "union",
+        "method": "corroboration_boosted"
+      },
+      "experience": {
+        "source": "merged",
+        "method": "deduped_by_company_title"
+      },
+      "education": {
+        "source": "merged",
+        "method": "deduped_by_institution"
+      }
+    },
+    "overall_confidence": 0.906
+  },
+  {
+    "candidate_id": "cand_4504f684f792",
+    "full_name": "Bob Smith",
+    "emails": [
+      "bsmith@google.com"
+    ],
+    "phones": null,
+    "location": {
+      "city": "Mountain View",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "github": null,
+      "linkedin": null,
+      "other": []
+    },
+    "headline": "Distributed systems expert with deep experience in large-scale storage.",
+    "years_experience": 12.0,
+    "skills": [
+      {
+        "name": "Java",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Distributed Systems",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Google Spanner",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Google Bigtable",
+        "confidence": 0.6,
+        "sources": [
+          "ats_json"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Google",
+        "title": "Staff Engineer",
+        "start": "2016-01",
+        "end": null,
+        "summary": "Tech lead for Spanner."
+      },
+      {
+        "company": "Amazon",
+        "title": "SDE II",
+        "start": "2012-07",
+        "end": "2015-12",
+        "summary": "DynamoDB team."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "end_year": "2012"
+      }
+    ],
+    "provenance": {
+      "full_name": {
+        "source": "ats_json",
+        "method": "best_source"
+      },
+      "emails": {
+        "source": [
+          "ats_json"
+        ],
+        "method": "union"
+      },
+      "phones": {
+        "source": [],
+        "method": "union"
+      },
+      "location": {
+        "source": "ats_json",
+        "method": "best_source"
+      },
+      "headline": {
+        "source": "ats_json",
+        "method": "best_source"
+      },
+      "years_experience": {
+        "source": "ats_json",
+        "method": "best_source"
+      },
+      "skills": {
+        "source": "union",
+        "method": "corroboration_boosted"
+      },
+      "experience": {
+        "source": "merged",
+        "method": "deduped_by_company_title"
+      },
+      "education": {
+        "source": "merged",
+        "method": "deduped_by_institution"
+      }
+    },
+    "overall_confidence": 0.639
+  },
+  {
+    "candidate_id": "cand_0201e09438ae",
+    "full_name": "Frank Garcia",
+    "emails": [
+      "frank@example.com"
+    ],
+    "phones": null,
+    "location": null,
+    "links": {
+      "github": null,
+      "linkedin": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": null,
+    "experience": null,
+    "education": null,
+    "provenance": {
+      "full_name": {
+        "source": "ats_json",
+        "method": "best_source"
+      },
+      "emails": {
+        "source": [
+          "ats_json"
+        ],
+        "method": "union"
+      },
+      "phones": {
+        "source": [],
+        "method": "union"
+      },
+      "location": {
+        "source": null,
+        "method": "missing"
+      },
+      "headline": {
+        "source": null,
+        "method": "missing"
+      },
+      "years_experience": {
+        "source": null,
+        "method": "missing"
+      },
+      "skills": {
+        "source": "union",
+        "method": "corroboration_boosted"
+      },
+      "experience": {
+        "source": "merged",
+        "method": "deduped_by_company_title"
+      },
+      "education": {
+        "source": "merged",
+        "method": "deduped_by_institution"
+      }
+    },
+    "overall_confidence": 0.272
+  }
+]

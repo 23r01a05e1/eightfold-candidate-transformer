@@ -1,0 +1,76 @@
+[
+  {
+    "full_name": "Alice Johnson",
+    "primary_email": "alice.johnson@stripe.com",
+    "phone": "+14155550192",
+    "skills": [
+      "Python",
+      "Go",
+      "Kubernetes",
+      "PostgreSQL",
+      "gRPC",
+      "Shell/Bash"
+    ]
+  },
+  {
+    "full_name": "Bob Smith",
+    "primary_email": "bob.smith@outlook.com",
+    "phone": "+16505557834",
+    "skills": [
+      "Java",
+      "Distributed Systems",
+      "Google Spanner",
+      "C++"
+    ]
+  },
+  {
+    "full_name": "Carol White",
+    "primary_email": "carol@yahoo.com",
+    "phone": "+14155550011",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "CUDA",
+      "Transformers (HuggingFace)",
+      "Jupyter Notebook"
+    ]
+  },
+  {
+    "full_name": "Dan Brown",
+    "primary_email": "dan.brown@deepmind.com",
+    "phone": "+442079460958",
+    "skills": [
+      "Python",
+      "JAX",
+      "Reinforcement Learning"
+    ]
+  },
+  {
+    "full_name": "Eve Davis",
+    "primary_email": "eve.davis@company.io",
+    "phone": "+18005550199",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "MongoDB",
+      "TypeScript",
+      "Python"
+    ]
+  },
+  {
+    "full_name": "Bob Smith",
+    "primary_email": "bsmith@google.com",
+    "skills": [
+      "Java",
+      "Distributed Systems",
+      "Google Spanner",
+      "C++",
+      "Google Bigtable"
+    ]
+  },
+  {
+    "full_name": "Frank Garcia",
+    "primary_email": "frank@example.com"
+  }
+]
